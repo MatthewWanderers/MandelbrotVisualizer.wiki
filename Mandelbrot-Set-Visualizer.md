@@ -14,7 +14,7 @@ Visitors to the website will be able to explore the fractal landscape and in the
       * color gradient
       * number of iterations
       * auto generate specific zoom levels and coordinates
-* Bonus: 
+* Navigation: 
    * can pan smoothly
    * can zoom with mouse scroll
    * can save image to user's computer
