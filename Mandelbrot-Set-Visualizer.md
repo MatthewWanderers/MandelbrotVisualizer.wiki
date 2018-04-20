@@ -26,7 +26,7 @@ Visitors to the website will be able to explore the fractal landscape and in the
 
 ## Wireframes
 
-![](https://github.com/MatthewWanderers/NumberMunchers/blob/master/NumberuncherWireframe.png)
+![](https://github.com/MatthewWanderers/MandelbrotVisualizer/blob/master/mandelbrotwireframe.png)
 
 ## Timeline
 
